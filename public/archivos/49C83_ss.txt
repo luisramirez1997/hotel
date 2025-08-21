@@ -1,0 +1,12 @@
+
+--Proyectar con Emilio cuales serian el nuevo flujo hacia donde encaminar la bibiolteca sistema segun los cambios
+	que estos sean escalable para N bibliotecas
+
+
+-->En ultima reunion de viernes 13 definimos 3 nuevos documentos de menu/registro, definimos tambien que trabajaremos
+	las siguientes partes por orden, primero los menus, despues los buscadores, reportes.
+
+
+-->YA RECIBIMOS Emilio y Yo(Luis) los 3 documentos enviados por fatima para hacer los 3 menus nuevos. Hay que sentarse con 
+	Emilio a ver que se hara
+

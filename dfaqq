@@ -1,0 +1,1830 @@
+[33mcommit 5231d939d6d2dea0047bd345d5cb809031a04a15[m[33m ([m[1;36mHEAD -> [m[1;32mmaster[m[33m, [m[1;31morigin/luis[m[33m)[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 20 09:09:45 2021 -0600
+
+    added opcion to search by calidad en los proyectos
+
+[33mcommit 27c12c770aa3b4bdecd00563dc305c1589f04fbf[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 20 08:45:40 2021 -0600
+
+    still fixing detallitos all good
+
+[33mcommit 1eb9f17896e2df519f70cc64f263aaff95a84b5b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 20 08:32:56 2021 -0600
+
+    fixing detalles all good
+
+[33mcommit 25e2915e30af1359a85b082c3f749d0f0aaab43d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Oct 19 15:22:09 2021 -0600
+
+    validado cambio urgencias working 100 with fecha inicio updated
+
+[33mcommit 83451b7fc94171d693afde654244ae5193e7182b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Oct 19 09:22:01 2021 -0600
+
+    validated que solo admins y notificador cambien el pgr
+
+[33mcommit d46fed37c36a8fd3d754405489068d98532a78f4[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Oct 19 08:44:00 2021 -0600
+
+    fixing detallitos all working 100
+
+[33mcommit 998043b8761b56f58d8f77a2a0ea033496f5aefa[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 18 15:11:23 2021 -0600
+
+    working to avoid duplicate proyecto when se anula
+
+[33mcommit 0052c1e7548cd9be8c49119596fe5d03fc1d927c[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 18 10:55:39 2021 -0600
+
+    made better el pgr y added campo id_servcio when creating a new proyect
+
+[33mcommit 37203a191901f7bea4973f2cd1174796930bc6ec[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 18 09:11:28 2021 -0600
+
+    ended pgr option
+
+[33mcommit 23fa74a644ef176300047a8183e21c652fbe41a7[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 18 08:12:00 2021 -0600
+
+    working on opcion de pgr no ended yet
+
+[33mcommit e0c6fa8b64bf2ca7f7173736aa6bc77fe6fb8a1d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Oct 15 14:01:34 2021 -0600
+
+    added pgr metodo al proyecto
+
+[33mcommit a2be0989bdfb03c799075c73bab6ea32d3c46220[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 14 15:28:02 2021 -0600
+
+    added costo to servicios modulo
+
+[33mcommit ad7ef850f1f3ea9fc8dca723dc35c32bd3a12555[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 14 14:11:03 2021 -0600
+
+    added opcion de editar partida en diligencia a subsanar
+
+[33mcommit 3f47e9a2cc00303cc88b7c8e78411c11706b8869[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 14 11:29:04 2021 -0600
+
+    added opcion editar partida en diligencia resuelta
+
+[33mcommit f9a4bd780d5c4970ed9c15fb1d2bb390f0175c01[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 14 10:55:02 2021 -0600
+
+    citas edit and partidas/diligencias working good for recepcionistas y notificadores
+
+[33mcommit 63bd70639b7351bf8489a609ac6b2fa9be9d5f09[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 14 09:56:59 2021 -0600
+
+    citas working for super admin 100
+
+[33mcommit 9cc349db5bec3b7d608b48d851505420090ea671[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 14 09:46:23 2021 -0600
+
+    fixed partidas secundarias y primarias en modal
+
+[33mcommit 1caa8b7a5492786e26a92d1445788a09bb7f4256[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 13 15:54:51 2021 -0600
+
+    still working good
+
+[33mcommit 980ac5ca00862e7bf3f6db44f15c7d55aaf4c44c[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 13 15:38:54 2021 -0600
+
+    working on multiples partidas and tramites to one proyecto
+
+[33mcommit d2a348cce4de2f2251dc3b2ef98dafe419b67745[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 13 10:54:52 2021 -0600
+
+    recolocating modal de form repeated to add tramites working 100
+
+[33mcommit 3f83e2b5e9607d62eede46d9dd08e8847b223432[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 13 10:15:33 2021 -0600
+
+    starting to move where located form repeated stillw working 100
+
+[33mcommit 256e2b342a0739b602310ca7a9a8f7cfabf7afad[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 13 09:50:09 2021 -0600
+
+    fixing detalles and good 100 working form repeater
+
+[33mcommit e36e3f4b5b15abc197783ff25f1d97a1679fabab[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 13 09:39:50 2021 -0600
+
+    added working form repeater good
+
+[33mcommit 89e6be0c138b49e9ce429cea1a7eff8e74588e0a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Oct 12 10:52:08 2021 -0600
+
+    added who edited partida en un proyect/diligencia
+
+[33mcommit 1dd599ea946e3f3412e6ed272e92992fc62df0db[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Oct 12 09:14:39 2021 -0600
+
+    starting detalles
+
+[33mcommit 5e9fb99130b72866c61458f309908ddc5af1d9fa[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 7 15:36:12 2021 -0600
+
+    added funcion de reagendar cita funcion/
+
+[33mcommit d5a0409a3de816a01ac04494736aa43cde446913[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Oct 7 13:40:49 2021 -0600
+
+    start fixing pago  y validacion diligencia!
+
+[33mcommit 6ce7d42bb5752b810d108381a5e083f92394ba94[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 6 11:09:53 2021 -0600
+
+    added opcion de asignar calidad a un proyecto
+
+[33mcommit 6987090aced08a173bc75754a1f48eecdfc29284[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Oct 6 09:01:39 2021 -0600
+
+    added funcion to asignar proyecto to calidad
+
+[33mcommit 27612716c006cb5ea7077a2f99badc6fe84654d6[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 4 16:06:16 2021 -0600
+
+    working on asignacion de calidad al validar proyecto
+
+[33mcommit 962496af4fe25e55b6704ebf0c379bf56bb03fc2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 4 14:18:15 2021 -0600
+
+    add opcion to edit partida en diligencias
+
+[33mcommit 2f8c26a01cbd11ceb6ef95f87f75cde2bbf95d2e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 4 11:23:14 2021 -0600
+
+    fixing filtro de tipo urgencia en proyectos para admins and resolutores
+
+[33mcommit 445ffeec770ce85cf46b651b0b79c750c5b0a6f5[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Oct 4 10:00:52 2021 -0600
+
+    adding tipo urgencia en filtro de proyectos
+
+[33mcommit 49e0ef5225efbdbe4e0d4922583d63e5349b95ef[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Oct 1 15:52:10 2021 -0600
+
+    working on citas detalles to home and index
+
+[33mcommit fa8763584e7b4474c7afac770a97a90dd7be5077[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Oct 1 13:47:49 2021 -0600
+
+    working on referencias de calendario2
+
+[33mcommit 697eec787492a8fc1fceece7957c08c908d82835[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 30 11:05:06 2021 -0600
+
+    added notificacion status on citas
+
+[33mcommit 703ec0a6962e2733e54f50201ffef4e659b7a8ef[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 30 10:14:43 2021 -0600
+
+    fixing hora de citatorio
+
+[33mcommit 5dd91a7c7fb9f7e27711e3e424b598f87342ee06[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 30 09:34:28 2021 -0600
+
+    working on update to urgencia of proyectos instead of citas
+
+[33mcommit dfb0a980a0a05dae6869eac10cb1bc9e973599b4[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 29 14:38:31 2021 -0600
+
+    still fixing tipo urgencia from cita to proyectos
+
+[33mcommit e77d4fe0293d3d706a14909831f1fd7c87048b3a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 29 13:18:51 2021 -0600
+
+    add funcion to count holidays and weekends
+
+[33mcommit 7d13452f92895f362aefd17d924cc69a4c356132[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 29 08:58:34 2021 -0600
+
+    added catalog de asuetos
+
+[33mcommit 807dc7d9bedd3c2acb4e388de8c01cc0d84d615c[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 28 16:01:19 2021 -0600
+
+    adding holiday logic
+
+[33mcommit fa7eb7f1e3e1466d1e2a9cff7fdaf8e6cccbdab2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 28 15:50:25 2021 -0600
+
+    adding calculo de weekeneds
+
+[33mcommit 8e56d1613b5c241ae7393df9621e3a068f76916e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 28 10:35:23 2021 -0600
+
+    adding am pm to citatorios view
+
+[33mcommit 7bb8b72efa301b2e90872d7a70e3a93145c569d6[m
+Author: hrlernesto <hrle9720@gmail.com>
+Date:   Mon Sep 27 21:40:22 2021 -0600
+
+    making it work on lius laptop
+
+[33mcommit 722764043297f286b5fd1194a19dc5fc6a1d299f[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 27 15:35:35 2021 -0600
+
+    colocando diligencias views en citatorios
+
+[33mcommit e87bf41af430a919fe7c7744da2007b06a4cef77[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 27 15:12:39 2021 -0600
+
+    working on citatorios pdf
+
+[33mcommit 8a3421c93f495dda32a056723c05608a6fbdef75[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 27 11:52:38 2021 -0600
+
+    continue checking detallitos de citatorios
+
+[33mcommit 1f1d02e1ce5269fd82d1e646084d8ead38576364[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 27 11:46:40 2021 -0600
+
+    checking detallitos delos citatorios
+
+[33mcommit cca38ee62607cd15d78270ecda92613593a3acda[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 24 16:00:52 2021 -0600
+
+    checking diligencias de citatorios y diligencias
+
+[33mcommit 9318d8b60827a91eeb31355b0b74756990206f1e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 24 15:25:09 2021 -0600
+
+    working on citatorios rutas de creacion
+
+[33mcommit a5c74865d35df4610dde2fae732df93396c393bb[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 24 12:06:28 2021 -0600
+
+    fixing finding documentacion/citatorios segun rol
+
+[33mcommit e703a146f39a380b95a89f607541a52b9c2b3409[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 24 11:49:37 2021 -0600
+
+    added citatorio detalles segun if de retiro/correcion
+
+[33mcommit e7340be578d67866287efa3c709b74fdf091371b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 24 09:11:53 2021 -0600
+
+    fixed diligencia de observacion when no hay partida
+
+[33mcommit 33081bd0bcf9fedea79e8f3fe22a87c5474bcd89[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 23 11:15:48 2021 -0600
+
+    changed view of proyects index and added citatorio index
+
+[33mcommit 843d1414bcda85a71a3556230a2d1e97de892b1e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 23 08:14:30 2021 -0600
+
+    added opc de filtor por fecha en citas index
+
+[33mcommit 3948904e11ad60dd6b57baa5701ddec2a9898ed2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 22 15:02:23 2021 -0600
+
+    fixed detallitos filtro citas segun rol
+
+[33mcommit c5a8bfa310c550f3f946327980bd2877b9511139[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 22 14:01:18 2021 -0600
+
+    added buscador de citas por fecha
+
+[33mcommit acd5dc1c306ccf9d6acbfe79d9783b6c5faca469[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 22 09:05:03 2021 -0600
+
+    continuando
+
+[33mcommit 4a2c4fce8af1ac56d027a14159fa93b2e2f8e681[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 21 14:25:02 2021 -0600
+
+    working how to add referenciatramite to each adjunto
+
+[33mcommit 461ce8bb35d8a4a05029593050c2b21e1c20f94a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 21 11:30:51 2021 -0600
+
+    added adjuntos on vista de proyectos
+
+[33mcommit 1b564d6ec84ecdccd34da966bf9313863732c2af[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 20 15:30:35 2021 -0600
+
+    added documentos adjuntos to citas
+
+[33mcommit c58fe0147758a60c81299a76ca9b972db94c1df8[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 20 14:48:21 2021 -0600
+
+    working on proyectos for all roles
+
+[33mcommit e88cba3dcda7ffa08bb8666f2b6c0ccaaeb3ae8e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 20 13:21:43 2021 -0600
+
+    doing best the find code
+
+[33mcommit 0f768af16825493b1540ea104f5c8327ebd6b365[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 17 13:35:43 2021 -0600
+
+    update composer
+
+[33mcommit bb4ead6665ef3ebd5a1e2e4af67c4038038d4196[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 17 13:25:07 2021 -0600
+
+    detallitos
+
+[33mcommit a148a372d4de98dfb575a75a4d45222788958fc3[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 14 14:30:45 2021 -0600
+
+    FIXED FIND AND FIND 2 FOR ROLES
+
+[33mcommit 39248ed8c66392fc7fdfc7996a0eeadfa6fb7c60[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 14 12:03:16 2021 -0600
+
+    fixing y ordenando find and find2 segun roles
+
+[33mcommit af453feba68e50c90b19494b456560229752ddc1[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 14 11:13:33 2021 -0600
+
+    added edit link to partidas/diligencia
+
+[33mcommit b9ec747d46fbec1ebe6aef09ca7b14d3b26bd2c7[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Sep 14 09:03:09 2021 -0600
+
+    checking flujo
+
+[33mcommit f514b1a7c8b34651c0890f31efb4131957885ac1[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 13 13:27:30 2021 -0600
+
+    fixing permiso notificador to asignar resolutor
+
+[33mcommit 5fe03e21dee74d9ef726bd1b6d9ce2c01ce3be1e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Sep 13 11:35:10 2021 -0600
+
+    remove search input at finding time
+
+[33mcommit a7d4b29fe596470715826c9e4edcaceb2f1dc578[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 10 16:03:09 2021 -0600
+
+    working on busqueda de resolutores and views
+
+[33mcommit a35adf9208f0e3f467721e866103e92bbecae3a9[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 10 15:33:37 2021 -0600
+
+    fixing views de proyectos and find/find 2 for roles
+
+[33mcommit e2d9e298930a3db903ef12a46f9bb2fb1f91a94c[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 10 09:11:38 2021 -0600
+
+    ordenando estructura casa and view de proyectos by rol
+
+[33mcommit c51c41add762700404bd4a035d0ed5b6146081f3[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 9 15:53:10 2021 -0600
+
+    working on detalles flujo diligencias
+
+[33mcommit 0aa58dfaf5dc2425e775af05f035b323a99d6e9f[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 9 13:35:39 2021 -0600
+
+    working on flujo de proyectos asignar/anudar/validar/etc
+
+[33mcommit 5b3ee067117b70b921cd52e731394656aa9f8c72[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 9 10:28:08 2021 -0600
+
+    fixing detalles viendo proyectos indiviual
+
+[33mcommit bfe34e084996ec8ae0c145d0bd89732f9aca17bd[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 9 09:47:38 2021 -0600
+
+    updated detalles deleting comentarios de proyectos
+
+[33mcommit b5f36fceb1259e41b151ad9fbbe260e167ac05f1[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Sep 3 09:32:01 2021 -0600
+
+    fixing citatorios de diligencias a enviar
+
+[33mcommit b8dc8e116d726e3fb6ab4aa998bd2ddef01a0fd5[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 2 15:11:18 2021 -0600
+
+    fixed detalles para agrupar proyectos by resolutor
+
+[33mcommit c62e18bf3a6fe826f5e8d578fa891a6bed812db2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Sep 2 14:10:34 2021 -0600
+
+    fixed detalles de proyectos resolutor
+
+[33mcommit 2bad47a8eb29465c3eb33cd103d47271251e4ead[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 1 14:17:42 2021 -0600
+
+    fixing detallitos and start working on flujo de diligenciaas/citatorios
+
+[33mcommit 2a7703b5933c84c0a5a5c7f04d013d97bdb83e49[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Sep 1 10:38:33 2021 -0600
+
+    fixed detallitos and stargint checking flujo diligencias
+
+[33mcommit 795bb8e4ed356bd5455212d78608e123ff3b5c21[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 31 15:57:38 2021 -0600
+
+    added funcion eliminar3 para partidas when proyect is created already
+
+[33mcommit afca6b496be191d746e6744980f2e568fc1e8ad2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 31 13:43:25 2021 -0600
+
+    fixed detalles crud partidas
+
+[33mcommit 0b1e5ca707d4449430899cbf90b10f5fc9d0db77[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 31 12:04:10 2021 -0600
+
+    added check for partida principal en modal
+
+[33mcommit b526a6901c647013b543a378f720866d3ccb309d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 31 11:31:35 2021 -0600
+
+    fixed diseño modal partida
+
+[33mcommit 387c87b8f0ee6aff6ca170ec3f76629c9856a34d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 31 10:06:19 2021 -0600
+
+    fixed removed partidas when anular diligencia
+
+[33mcommit f7127d13afad4a85e21388bc9c97076e52d9aeeb[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Aug 26 16:05:53 2021 -0600
+
+    added opcion to revomve tramite in cita review
+
+[33mcommit e138956b5ba70694c5be12f7569a1ca26912a217[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Aug 26 13:31:36 2021 -0600
+
+    fixed detalles para validar diligencia x diligencia
+
+[33mcommit f56acc535c0e3afeb29bf77254fcda81eba8cb1b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 25 11:15:15 2021 -0600
+
+    detallitos
+
+[33mcommit bfbed4ab113fd72689fd72660a28ef09e941425b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 25 10:40:09 2021 -0600
+
+    adding features of anular/activar diligencia
+
+[33mcommit 62fb6618707d778536c29830b886ce885cec486b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 24 13:37:47 2021 -0600
+
+    continue working
+
+[33mcommit e606a4c195f5af44397f9229a301ec278e26f4a5[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 24 09:22:23 2021 -0600
+
+    dimos permisos a recpecionista para ver proyectos y dejar comentarios solamente
+
+[33mcommit 0e2b2cab37615af7f3828bb2518a88d72de12d55[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 24 08:58:01 2021 -0600
+
+    fixed donut chart empthy when not projects in the month
+
+[33mcommit 04bc8debd38ac22f60141cd2d02835b26c873a31[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Aug 23 15:44:47 2021 -0600
+
+    added opcion to change tipourgencia in PROYECTS
+
+[33mcommit 27241c2e9100962f7783fb71c8ec1bea7840a593[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Aug 23 11:35:31 2021 -0600
+
+    working on flujo de cita from recepcionista/noti/resolutor/calidad
+
+[33mcommit 775d45c82907d2a7bf5f548b2668362bb7476355[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Aug 19 11:22:05 2021 -0600
+
+    fixed partidas by proyect/tramite
+
+[33mcommit 786dffdb02c475d0fbbf21040b47029102fc94dd[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 18 14:21:00 2021 -0600
+
+    checking flujo working but missing
+
+[33mcommit ada003b53c53e08d1136805fe50343b7143309d9[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 18 14:00:12 2021 -0600
+
+    fixing proyectos individuales by tramite
+
+[33mcommit b2f145f3f416d4c3a9d431ae736bf9bb523c5eab[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 18 12:00:15 2021 -0600
+
+    fixing la asignacion y reasignacion de resolutores
+
+[33mcommit a2eee8ed31511211c60499c71202a7bc5a98b102[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 18 10:41:24 2021 -0600
+
+    working on creating proyect by tramite
+
+[33mcommit daf7648cd9f4006979c0244d5498f1fbe827de55[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 18 08:25:42 2021 -0600
+
+    added ejemplos word/library
+
+[33mcommit 2831ddc1da9cd301cfea98a6a54b93addce317c9[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 17 11:56:38 2021 -0600
+
+    trying word
+
+[33mcommit 4290b2189d87b021d6985c9809eb7f580f9304ce[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 17 11:40:45 2021 -0600
+
+    working
+
+[33mcommit 02b2a1d4489a4fe3cef82fe87b0dc77e24fb3e40[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 11 15:20:25 2021 -0600
+
+    added donut chart working 100!
+
+[33mcommit 416ded2929edc7d47755f98f889e82ec60ed0b31[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 11 12:07:20 2021 -0600
+
+    trying to add my donut chart
+
+[33mcommit 5a16d0fb8d7b250df2900010d83fdfccd395fca9[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Aug 11 09:21:29 2021 -0600
+
+    checking las citas in calendar
+
+[33mcommit 65153ea99896e5739e3fe8c89e3d1f234621ff1f[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Aug 10 15:09:25 2021 -0600
+
+    fixing first correlativo by year on citas
+
+[33mcommit cde60aa133220396cebd0bc380d754932a7ed129[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Aug 9 14:04:47 2021 -0600
+
+    removed pre to fix long statements observadablasepdf
+
+[33mcommit 10ab322dcfed40296d17acb376fa9de4c18d611e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jul 30 09:02:42 2021 -0600
+
+    added validaciones flujo diligencias
+
+[33mcommit e056f45f953491f4849dafa47926849c460ca756[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 29 15:22:53 2021 -0600
+
+    checking
+
+[33mcommit 72e29de6c22290f68296f5fc6464dab411623b72[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 29 14:28:08 2021 -0600
+
+    added flujo de finalizar retirar diligencia
+
+[33mcommit 5f5838086924251dd337fe78dee118acca6a3a0b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 29 13:55:47 2021 -0600
+
+    added estado historico to index view of proyect
+
+[33mcommit e1259e20d8bffa271ee4d8c29f5128d5c0f42c33[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 29 13:32:28 2021 -0600
+
+    cleaning home view
+
+[33mcommit 1652084453342a6354f6b2eee58cf70ab9c041d4[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 29 13:04:28 2021 -0600
+
+    added calendar to home view
+
+[33mcommit 67aebe304942eeaa22c759d09a18668fca282bdf[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 29 09:10:41 2021 -0600
+
+    colocando historico de reasignado despues de subsanar un tramite!
+
+[33mcommit eaa52cbf77f6e58ebf6410d87ad7a94be3dab781[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 15:26:59 2021 -0600
+
+    working boton de finalizar cita subsanacion/correcion
+
+[33mcommit 80db3992030d041012dda3b4e0ccb2807d3b79b1[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 13:36:53 2021 -0600
+
+    fixing detlles de subsanar pdf
+
+[33mcommit 719d9c1a1463d8ee56a8725dde961b92a1775758[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 11:59:36 2021 -0600
+
+    STILL CHECKING diligencias cuando subsana proyecto y crea cita para ello
+
+[33mcommit 51a60210a3dae443089b6a25e4d5e7bb3fd9252e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 11:44:54 2021 -0600
+
+    checking flujo al observar un proyecto
+
+[33mcommit a4241965545c8338b4369a1b72919a9a19637a7e[m
+Merge: 57fc442 01b6eff
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 10:51:55 2021 -0600
+
+    Merge branch 'erick' of https://gitlab.com/SanSalvador/sindicatura
+
+[33mcommit 57fc442213a9f650b6f712cd98adff4fafe8a178[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 10:51:37 2021 -0600
+
+    fixed cantidad en tipo cita
+
+[33mcommit 01b6effa99295720732a251aa42ae51c35de003a[m[33m ([m[1;31morigin/erick[m[33m)[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Wed Jul 28 10:38:30 2021 -0600
+
+    FIXED fecha muestra tildes en dias de la semana
+
+[33mcommit 1f42bb9bd4173f3782ce06bcfa78ce3bc8fcbad1[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 10:29:57 2021 -0600
+
+    added validacion de partida before creating proyect
+
+[33mcommit 56a1b06de7b564e401a1a18e8f69516e7c1d201a[m
+Merge: dcddd64 31e7009
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Wed Jul 28 09:48:55 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into erick
+
+[33mcommit dcddd647e0f53646e9783086637aa11726e89373[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Wed Jul 28 09:48:29 2021 -0600
+
+    merge
+
+[33mcommit 31e7009b6b06422fc38bafd0544532024811369e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 09:46:09 2021 -0600
+
+    fixing detalles
+
+[33mcommit 28c6996bd5266f94c43a2be4867f008b7f089d47[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 09:06:49 2021 -0600
+
+    fixing detalles
+
+[33mcommit 67c317611c3b74edd7235308c5ef2938ef63a980[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 28 08:21:52 2021 -0600
+
+    still working on agendar subsanar una cita
+
+[33mcommit f1f63a8307ed76316e50c4960fb8de66d1069728[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 27 13:35:05 2021 -0600
+
+    working agendando cita para observacion
+
+[33mcommit 26b66862312c08b9c40ccdc2d891b5f7fe17350c[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 27 10:03:22 2021 -0600
+
+    added dinamic diligencias botones en proyecto vista
+
+[33mcommit 006ae0ca03b24678b38428ead7cb4ab9006a0622[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 26 16:02:30 2021 -0600
+
+    wokring on diligencias contenido
+
+[33mcommit 7d9b728a1ceec5545ee187415e73fd6bb4c560f3[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 26 15:02:00 2021 -0600
+
+    fixing citatorio de iniciar tramite
+
+[33mcommit db21c8068aa3aa08394984bcd0085262aa454bcb[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 26 14:48:28 2021 -0600
+
+    remove menu documetos
+
+[33mcommit 00b602ce31591097658521e699225aaac92980b8[m
+Merge: b00edfc 2f3b33f
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Mon Jul 26 13:01:46 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into erick
+
+[33mcommit b00edfc124c84633cdb878368187a72a02c49de6[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Mon Jul 26 13:01:21 2021 -0600
+
+    merge luis
+
+[33mcommit 2f3b33fbc44f0dc123a1c1031ba7fee89f7b1710[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 26 12:55:03 2021 -0600
+
+    checking merge with erick
+
+[33mcommit d95b8e703b5216f675ed3afebf87d440eb184bde[m
+Merge: 6533371 8e3776f
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 26 08:55:09 2021 -0600
+
+    merge with erick lunes 26
+
+[33mcommit 6533371c9332d86c1f9326cd9733e8c46185b66d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 26 08:54:25 2021 -0600
+
+    updated calendar
+
+[33mcommit d4d52267d6e6a1065c347fc53ed515b638ff474e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 26 08:25:53 2021 -0600
+
+    addign status to citas historicos para reagendar and have calendar updated
+
+[33mcommit 8e3776f896fb09e4d2275aeb30438893827d4a1a[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Fri Jul 23 16:01:36 2021 -0600
+
+    fixes
+
+[33mcommit 50d3cc3ee65e0b72d15e7a20dba8e820c86b858d[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Fri Jul 23 15:59:48 2021 -0600
+
+    ADDED buttons
+
+[33mcommit fad65359cedaa6f3cfa7636139a5e0476113fcca[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Fri Jul 23 15:55:20 2021 -0600
+
+    CREATED resuelto, observacion and oposicion modules
+
+[33mcommit e041475821b83b272c282726707fabe136055b1e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jul 23 14:02:10 2021 -0600
+
+    added referencia para tramites
+
+[33mcommit d039b5830777cd1a6283695a3882497177f0cbf1[m
+Merge: cc8a881 d5aecef
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jul 23 12:05:36 2021 -0600
+
+    merge with erick
+
+[33mcommit a535080942a9435d83ca9f2b941308e888865020[m
+Merge: 54e1852 cc8a881
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Fri Jul 23 10:08:07 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into erick
+
+[33mcommit 54e18520376dbc9d1b494e711e485342d98311e2[m
+Merge: d5aecef 4ee4504
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Fri Jul 23 10:07:49 2021 -0600
+
+    merge luis
+
+[33mcommit cc8a881c910fe7b305c99b08bc6f68430ae3d300[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 22 12:11:03 2021 -0600
+
+    fixed ver individual
+
+[33mcommit d5aecef6985f46492763602b8674cdb1f72a4056[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Thu Jul 22 11:46:31 2021 -0600
+
+    changes to resuelto module
+
+[33mcommit 4ee4504724317150707af9e96115eb08567ae5a2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 22 10:13:18 2021 -0600
+
+    added tramite field en partida table
+
+[33mcommit 8a3200f9176166c6bb2c1480e33e55c54c254352[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 22 08:53:46 2021 -0600
+
+    added fecha_inicio with semaforo working and tipo urgencia
+
+[33mcommit 804d76e7ae55abd03c1fdcc46072f3e43ccbac9c[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Wed Jul 21 15:44:47 2021 -0600
+
+    fixes
+
+[33mcommit 722c35a87d3cfb17b32ad5d45fb00d7a95b9a4a2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 21 15:04:48 2021 -0600
+
+    merge with erick
+
+[33mcommit 81be9a2c2281d85974918b20ba4c4f247622aa23[m
+Merge: 0f3a2d9 d2123f1
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 21 14:50:27 2021 -0600
+
+    Merge branch 'erick' of https://gitlab.com/SanSalvador/sindicatura
+
+[33mcommit 459663bf7b13fd1bc31ad46a8b4ac15267e38722[m
+Merge: d2123f1 0f3a2d9
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Wed Jul 21 14:31:35 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into erick
+
+[33mcommit 0f3a2d96a9732d553ce0076d475d97401316c77b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 21 14:16:47 2021 -0600
+
+    termine semaforo dinamico con dias y colores
+
+[33mcommit d2123f168ab2b17c9960c2be83fc3bd48974ba0a[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Wed Jul 21 14:16:17 2021 -0600
+
+    Created proyectos PDF
+
+[33mcommit 8be1d2c477a07f2c50312582426afd00c548ab76[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 21 10:04:05 2021 -0600
+
+    added buscador en tipo urgenciacontroller
+
+[33mcommit 47a8c943ca0b3e03fcd07e132023064dc0183c7c[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jul 16 08:47:37 2021 -0600
+
+    addedd colors opcion to catalogo de tipourgencia
+
+[33mcommit 18811033c5f9f6d251b909017213ef2a028297af[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 15 13:37:23 2021 -0600
+
+    fixing #referencia en calendar view
+
+[33mcommit 0a5c556b5d30288d204d3487f1376a5b1f4ca0d6[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 15 10:39:32 2021 -0600
+
+    added vista de proyectos resolutores individual
+
+[33mcommit 1929ea7f93d38a864a60bdcb8756a92e0bbb4372[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 15 10:16:55 2021 -0600
+
+    fixed find per role
+
+[33mcommit 3115e97ded27875126fac13789fd3f8356895542[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 15 09:57:10 2021 -0600
+
+    detalles esteticos
+
+[33mcommit e33472e35c6faac818bd3a865bd9efd687ab4e31[m[33m ([m[1;31morigin/marlon[m[33m)[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Thu Jul 15 08:13:22 2021 -0600
+
+    ADD fecha_inicio proyecto
+
+[33mcommit ed160e2c26c49bc42253e392af5958c058bee0bd[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Tue Jul 13 08:26:09 2021 -0600
+
+    MOD navbar
+
+[33mcommit c160f1ef51a4768f1fc2b3864a777ff2aebdbb52[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Mon Jul 12 13:07:21 2021 -0600
+
+    changes
+
+[33mcommit ba4bc0a3c5a6a9da6779be100819c2c5b246de58[m
+Merge: 6a5d078 e7a47b0
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Thu Jul 8 14:22:36 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into erick
+
+[33mcommit 6a5d078772497d172c5d324972a8725b5ae06b27[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Thu Jul 8 14:22:05 2021 -0600
+
+    Changes PDFs
+
+[33mcommit 0909b96e90f2cbf29fe8542ad9e0dd8fac5a613d[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Thu Jul 8 11:56:29 2021 -0600
+
+    fixes
+
+[33mcommit 1a9cc4156370207d227cc4b0daa7787972b36145[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Thu Jul 8 11:38:15 2021 -0600
+
+    fixed date format
+
+[33mcommit f175e5dd393ed74d025ef75018db290e98e48117[m
+Author: Erick Mark Arias Suriano <emarias@amss.gob.sv>
+Date:   Thu Jul 8 11:04:12 2021 -0600
+
+    CREATED VIEWS citatorios
+
+[33mcommit c2a673dd7f0795bdbd0bcddfc46de3d329619607[m
+Merge: baa5b86 e7a47b0
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Wed Jul 7 08:28:13 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into marlon
+
+[33mcommit e7a47b05a7fe3a3be6d11478fa23ef4c5c32f926[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jul 7 08:04:33 2021 -0600
+
+    last update luis
+
+[33mcommit baa5b86b8f8b1f16320033df113378abeabd18b4[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Tue Jul 6 15:56:55 2021 -0600
+
+    MOD mostrar calendario
+
+[33mcommit 1e3b92f7b7a74ffdf47cac06d255c4ebbec630c7[m
+Merge: 0786d41 49be813
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Tue Jul 6 15:45:18 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into marlon
+
+[33mcommit 0786d411b25e8f99a911cb5c1131b83c0974ecbf[m
+Merge: 4b60eb8 99bd1c9
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Tue Jul 6 15:45:07 2021 -0600
+
+    MOD alert
+
+[33mcommit 56b36f68b600d28aa309a22a1c40b115fae744d8[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 6 14:41:51 2021 -0600
+
+    fixing finds
+
+[33mcommit 49be813de80701cf1276cc11fd31b0b9a36f1281[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 6 14:09:17 2021 -0600
+
+    working on vista de notificador
+
+[33mcommit d5bfa5ad5f0d845b90eec78f48532f77056b386d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 6 12:04:24 2021 -0600
+
+    fixed calendar view!
+
+[33mcommit 5bea1b1e1ee69e6d0519e211ea6595d753cb1224[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 6 11:46:39 2021 -0600
+
+    added link de citas a proyectos and viceversa
+
+[33mcommit 1c1c6b824873925476841c6dc3ce2f2a58002341[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 6 10:31:00 2021 -0600
+
+    card working of semaforo dinamico al cerrar proyecto
+
+[33mcommit 4b60eb8d4a1f9463a1655c0a7596a4d54b3214a6[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Tue Jul 6 09:41:04 2021 -0600
+
+    MOD permisos de cita
+
+[33mcommit 99bd1c98d3a9260f247d6367c69f0ae676b540bf[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 6 09:31:45 2021 -0600
+
+    added semaforo working
+
+[33mcommit a85a64dca4c327a57c40bf8edd621db953f08758[m
+Merge: 5dc0d93 68b6784
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Tue Jul 6 08:50:59 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into marlon
+
+[33mcommit 5dc0d938bb6621846637fbf739957214bf59b9cb[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Tue Jul 6 08:50:41 2021 -0600
+
+    MOD permisos de cita
+
+[33mcommit 68b6784153201bf6ce5412073884743bf191e96a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jul 6 07:51:53 2021 -0600
+
+    working on blink semaforo
+
+[33mcommit 847553eacea63979839b4d445c33c17996b3bbb9[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 16:00:26 2021 -0600
+
+    blink option for semaforo
+
+[33mcommit ea48fb1a0a96d2bde37c175f289e763cc56aa993[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 15:41:15 2021 -0600
+
+    alert
+
+[33mcommit 8af0f79504979f8f8d28e7da111948c0c1db2dea[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 15:15:35 2021 -0600
+
+    fixed navbar
+
+[33mcommit 0a4f6a83ecc7744419d42e5b2e381b7de1f704b4[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 14:15:42 2021 -0600
+
+    add detalles para notificador view
+
+[33mcommit 9ee9a2e9d3c2a6c5ccdeac3c35f5a606e334a374[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 11:57:19 2021 -0600
+
+    checking admin vistas working
+
+[33mcommit 7d865b08541232bfcc7c43a27c2aa9f02cb95f3c[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 11:37:00 2021 -0600
+
+    fixing detalles super admin
+
+[33mcommit 8223d16298743243303e2853a4cbaa582d0f84ef[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 11:11:27 2021 -0600
+
+    correciones
+
+[33mcommit 8db4792b2580982aaa1226aae2977871850566a6[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 08:29:44 2021 -0600
+
+    added menu/modulo de citatorios
+
+[33mcommit 4ec5d4c4afa4a53ae774e743e1fc9668200ccc07[m
+Merge: d82952a ec808c3
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 08:23:22 2021 -0600
+
+    Merge branch 'marlon' of https://gitlab.com/SanSalvador/sindicatura
+
+[33mcommit d82952ad24fc5a47fa9f6235a1f36c736e9d54a4[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jul 5 08:23:11 2021 -0600
+
+    working en horas last time on back friday
+
+[33mcommit ec808c3fa7c9778b1d73eb06ce0e1bcc7e727791[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Fri Jul 2 16:12:40 2021 -0600
+
+    Changes for view detalle unico
+
+[33mcommit 55ed221649c883cc729f7e310a27c06699d4698a[m
+Merge: 0fdf4e5 dc5f513
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Fri Jul 2 09:56:21 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into marlon
+
+[33mcommit 0fdf4e5a1d173f63fd26e52df4e2fc190e107d9d[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Fri Jul 2 09:50:17 2021 -0600
+
+    MOD redirect citas && helpers 2
+
+[33mcommit 658be675105f2e45d776ad985e87f7e0269f9f68[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Thu Jul 1 16:00:46 2021 -0600
+
+    MOD detallecitas redirect
+
+[33mcommit dc5f513bb4efb765ed3145fd1f2105bb58fce25a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 1 13:56:20 2021 -0600
+
+    added part de resolutor
+
+[33mcommit e0f606dfccbcb24dadabe3d32d1e98592aa8a7a3[m
+Merge: 1fc06db b0110c9
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Thu Jul 1 13:19:40 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into marlon
+
+[33mcommit 1fc06dbe3c55608a878d7f8f1dd2fcded1efdcbd[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Thu Jul 1 13:19:28 2021 -0600
+
+    MOD scrollbar & dropdown partidas
+
+[33mcommit b0110c992f23b642d8e3c7702cf0ea8461bcf659[m[33m ([m[1;31morigin/lius[m[33m)[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 1 13:07:10 2021 -0600
+
+    last updates
+
+[33mcommit a25294313c04c2e78df851092406d4608068b018[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 1 11:44:55 2021 -0600
+
+    ADDED ROL NOTIFICADOR AND USER
+
+[33mcommit 27235e0ea71fce1d3bd9d73c8ac1b743e79faafa[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 1 11:15:44 2021 -0600
+
+    added rol recepcionista
+
+[33mcommit 92860197b507a422c0858ec9ae22e01b31abbe5a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 1 09:39:59 2021 -0600
+
+    fixing vista admin and working
+
+[33mcommit 942e167ff8e18a41cb4454779d1e5e0ffa441ada[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jul 1 09:29:52 2021 -0600
+
+    fixing detalles}
+
+[33mcommit cde0e67c096539b8a000956c3d6fb14075557775[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 30 10:29:17 2021 -0600
+
+    added opcion terminado
+
+[33mcommit 4ebee491f1002892c0fe56fababd30b0d032c04d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 30 09:24:15 2021 -0600
+
+    fixed css scrollbar
+
+[33mcommit 2333ae2e17ebfe13c1e7fb7dbf081cc74df313fe[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 30 09:14:45 2021 -0600
+
+    detalles de estados y fixing re asignacion a new resolutor
+
+[33mcommit 68fcd900ba746fc903da229ff9b8cbf94dd939df[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 30 07:54:08 2021 -0600
+
+    color
+
+[33mcommit 0ae62f9a872b850d242e9c67d45cfa194758354b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 30 07:52:04 2021 -0600
+
+    fixed scroll bar
+
+[33mcommit 2bdffe892b964f07a4e792e72caf2a0de907ef1d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 16:00:48 2021 -0600
+
+    added scroll bar
+
+[33mcommit c8384b80b4efea7828516572064989feddc74c9d[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 14:38:47 2021 -0600
+
+    added cascada deletes
+
+[33mcommit d5fc39359e2a16464fbf3b4935fea19ccb42e552[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 14:24:21 2021 -0600
+
+    delete cascada para tramite a servicios working
+
+[33mcommit 949bab1a0f6b394e4af371285f518b8ac9944acb[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 13:38:57 2021 -0600
+
+    last update
+
+[33mcommit 98b6b3c8f5f360e0f94e6c82875168c1f42ecb98[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 11:58:18 2021 -0600
+
+    remove post method to get VERINIDVIDUAL
+
+[33mcommit 38e43969142a7fc91f6d267034eacc07a047f5c1[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 10:56:25 2021 -0600
+
+    detallitos
+
+[33mcommit 0c8c20363baaab74d1b5ffff5b9ca29740a5d49a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 10:44:31 2021 -0600
+
+    ADD TIPO A CATALOG ESTADOS
+
+[33mcommit 7c294f5f2a6e27741adad9dcf64c07b3a3069ddd[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 29 10:09:21 2021 -0600
+
+    add detallitos de ver proyectos
+
+[33mcommit 0abf6f4be2da60b35c0bb01630ccfa82c6d43d75[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 15:24:07 2021 -0600
+
+    FORMULARIO DE RECIBIDO WORKING
+
+[33mcommit b32675fe2ccf25dd2828502c2e7e3d8335e8caae[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 28 15:10:05 2021 -0600
+
+    MOD estado proyecto
+
+[33mcommit 9c493d5d086def91c16fb8cf46f6c18c7de37758[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 14:53:49 2021 -0600
+
+    TRYING FORM
+
+[33mcommit f26b624e0406bd5561d6d714cfdd47f1bebaa535[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 13:33:58 2021 -0600
+
+    merge missing verindividual post
+
+[33mcommit 12214d4187d258173334ef2093605b826cacec15[m
+Merge: b45046a adb4e10
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 13:31:44 2021 -0600
+
+    merge de comentarios marlon
+
+[33mcommit b45046ab6d294b3aad814df9fcfdc5b97c6b3c37[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 13:29:59 2021 -0600
+
+    mio
+
+[33mcommit d88ab8283689e2050f39754430ec083beb5c088f[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 13:25:03 2021 -0600
+
+    ADD HISTORICO
+
+[33mcommit adb4e101a04f53aa40c6b64c111917a8b31b0732[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 28 13:01:55 2021 -0600
+
+    MOD pestaña partidas
+
+[33mcommit 084e73d6f47b41700a6932965744a6b6c2d62efe[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 12:03:32 2021 -0600
+
+    added time line
+
+[33mcommit 3c6ca375f981ca0780ee754e96da3a46e66e36bf[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 11:43:03 2021 -0600
+
+    added historico de proyecto y estados de recibido a historicos
+
+[33mcommit fa7269ced4d1cea646ce1e4b2d5a3fdf2cd16968[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 10:23:32 2021 -0600
+
+    add metodo post para ver proyect
+
+[33mcommit f793928d85bdb5a63a7cda9e0917db316a2627f1[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 09:55:18 2021 -0600
+
+    added id cita a partidas catalogo
+
+[33mcommit d09f9775eb114698d799881bcc827a581c7a1a4d[m
+Merge: 5557e89 da7b9ae
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 09:20:59 2021 -0600
+
+    merge with marlon
+
+[33mcommit ae9c7acfa8b344dc504ad068ff4e91f7e017ca88[m
+Merge: da7b9ae 5557e89
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 28 08:49:59 2021 -0600
+
+    Merge Luis 28 jun
+
+[33mcommit 5557e89ae2347c79353ae1e6428327e05db7ac35[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 08:38:11 2021 -0600
+
+    added opc borrar cita con partidas
+
+[33mcommit 3bba981b042c78b1dc2fcbaf708a84cba7f39174[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 08:30:31 2021 -0600
+
+    fixed vista proyecto
+
+[33mcommit 9952f490514f8031142702d91c93b4c20fe3be75[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 28 08:24:08 2021 -0600
+
+    ADDED FORM PARTIDAS PARA DETALLE CITA
+
+[33mcommit da7b9aec6a8131c01e720266c359bb764bcca2ae[m
+Author: Marlon Orellana <marlon.orellana97@gmail.com>
+Date:   Sun Jun 27 23:52:03 2021 -0600
+
+    MOD chat comments
+
+[33mcommit dbffd301c30567b50eb0f57c98381fb4db78a43d[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Fri Jun 25 16:02:52 2021 -0600
+
+    MOD comments citas
+
+[33mcommit c963190849038219153768b6b26637565d2d028a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jun 25 15:58:59 2021 -0600
+
+    ADDED  FORM PARTIDA
+
+[33mcommit acc0edd7fcf5f807dd5c9e7e7e685a17dab55090[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jun 25 11:48:30 2021 -0600
+
+    added vista de tramites a proyecto y citas
+
+[33mcommit d726a6a01cd2c90cbb5cd58da181a102e84ddf7f[m
+Author: Marlon Orellana <marlon.orellana97@gmail.com>
+Date:   Thu Jun 24 22:52:59 2021 -0600
+
+    MOD ajax cita unica
+
+[33mcommit 0352bb96f64f02f6dad6f29dad55f66330f7e7e1[m
+Merge: b087ed7 12f0774
+Author: Marlon Orellana <marlon.orellana97@gmail.com>
+Date:   Thu Jun 24 21:17:16 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into marlon
+
+[33mcommit b087ed743d618d1218999e914671f0a4d7552a70[m
+Merge: d125bd5 fceb3f7
+Author: Marlon Orellana <marlon.orellana97@gmail.com>
+Date:   Thu Jun 24 21:16:20 2021 -0600
+
+    local changes
+
+[33mcommit d125bd531cee2b87c8ce06fe1bd92223ab1fab32[m
+Author: Marlon Orellana <marlon.orellana97@gmail.com>
+Date:   Thu Jun 24 21:14:16 2021 -0600
+
+    local changes
+
+[33mcommit fceb3f75dd1582a62525cfec0ed3fa016c2972d9[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Thu Jun 24 15:53:18 2021 -0600
+
+    MOD modal agendar cita
+
+[33mcommit 12f0774120e6ebb9f858331c0970d8a7df9be251[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jun 24 14:41:01 2021 -0600
+
+    added opcion de comentarios para una cita
+
+[33mcommit d2b5328cf8df79d4f1fb8e581dbf56e8d21eea0a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jun 24 14:15:31 2021 -0600
+
+    added validacion para validar cita despues de ser agendada
+
+[33mcommit dc57225f24db134ba809df5c775775f6b88a539a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jun 24 12:14:51 2021 -0600
+
+    ya guarda comentarios para proyectos
+
+[33mcommit 09c3bb10184529c15c75131ddc9fbf5d673caa24[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jun 24 10:49:14 2021 -0600
+
+    working on vista proyecto de resolutor
+
+[33mcommit a79eb62a8aaea775d3796d13ce83a79f8b7f8b13[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jun 24 08:08:57 2021 -0600
+
+    starting with resolutor part
+
+[33mcommit 315424a5b4062f6ec6b6de2309cc7c4f28334e1a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 23 16:03:09 2021 -0600
+
+    working on proyectos asignados!
+
+[33mcommit 07d260b45c85974b2ce5eed5b81ef89beb7c8135[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 22 14:20:23 2021 -0600
+
+    ya valida que este pagada o no una cita
+
+[33mcommit b09a5a707967fb002296f6306abf7d0a60c26686[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 22 13:16:33 2021 -0600
+
+    testing#
+
+[33mcommit cb6aaefa44ef50e9b2d881505f8608447081050b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 22 11:10:08 2021 -0600
+
+    added opts for cambiar estado by admin
+
+[33mcommit beb6679c427cfd3c6e0ddfa955049ecb5f3cf77f[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 22 10:39:40 2021 -0600
+
+    ya guarda asignacion by super admin
+
+[33mcommit c99fc06fa4e91fe88a0b3097a62d2cd44268a446[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 22 10:21:01 2021 -0600
+
+    trying to use post
+
+[33mcommit 4069ce833d9f929fadc6c0cf1ec59741ec340f09[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 22 08:46:49 2021 -0600
+
+    testing marlons calendar working
+
+[33mcommit 3433ed9a5ef2e930ec413a3741411656970eee1d[m
+Merge: 0241c58 5abde29
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 22 08:40:20 2021 -0600
+
+    Merge branch 'marlon' of https://gitlab.com/SanSalvador/sindicatura
+
+[33mcommit 0241c583103951dad53e3b44cfa333d5956e14e8[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 21 15:16:57 2021 -0600
+
+    ya valida hora de agendar cita
+
+[33mcommit d85b17198a2842df2492ec6923788ae31287e3e0[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 21 14:20:15 2021 -0600
+
+    working on pick up for hours
+
+[33mcommit 5abde291c8df2691f6a3b89ae648a9f2246e3d5a[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 21 14:11:25 2021 -0600
+
+    ADD calendar with appointments
+
+[33mcommit aaea845661b37b2f0ebf833de5dfc840dc847b6e[m
+Merge: feb91f0 ed2a48d
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 21 10:42:07 2021 -0600
+
+    Merge branch 'luis' of https://gitlab.com/SanSalvador/sindicatura into marlon
+
+[33mcommit feb91f0c4a0bbe9b28acedd0fd5277171cf4522d[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 21 10:42:01 2021 -0600
+
+    MOD detalle cita
+
+[33mcommit ed2a48d68b78494bf521a2ad90c619b80a9b7838[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 21 10:10:16 2021 -0600
+
+    added detalles de agendar y asignar resolutor working 100!
+
+[33mcommit 56ba163d41c65adc3c9e8efc44af47aae29f6a04[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Fri Jun 18 16:01:20 2021 -0600
+
+    MOD pruebas calendario
+
+[33mcommit 5223789c6c09f90799309949720877cb6a07d434[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jun 18 15:39:25 2021 -0600
+
+    trying count para asingar a resolutor
+
+[33mcommit 3eec72396725e9af4d866eaf023af9e8b18f104b[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jun 18 13:53:04 2021 -0600
+
+    cita agendada
+
+[33mcommit 8a73fa1143595cddf20b11ca8c34699a9c9e0e51[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jun 18 13:34:14 2021 -0600
+
+    working on detalle cita individual y agendar
+
+[33mcommit b23590591e368ac19ab3e28b8b9da6c1665b9dfa[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Fri Jun 18 09:25:18 2021 -0600
+
+    working on detalle individual cita
+
+[33mcommit 7fa463a6094aba520a8a109dd284c0e4681e2c5b[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Wed Jun 16 16:03:39 2021 -0600
+
+    MOD fecha citas
+
+[33mcommit 490b4c71882ff3fc5cceef4a7ff98db20f53b511[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 16 15:41:53 2021 -0600
+
+    added modal para agendar cita
+
+[33mcommit 790c026f4932a2af4049eb7a38f90959ee707ecc[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 16 13:36:57 2021 -0600
+
+    add destalles citas index
+
+[33mcommit c8b04ac7d183fe296e7559396dc7d8ffc167c132[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 16 11:00:29 2021 -0600
+
+    trying calendar idea
+
+[33mcommit c136c315fb80efd19c9a06000087932dd6cd4ce8[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 16 10:07:59 2021 -0600
+
+    added cards for citas
+
+[33mcommit 8b21d79f4a2404d7f4597fafa7b9968cb7092563[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 15 14:51:18 2021 -0600
+
+    Added tablas intermediaras citas y tramites
+
+[33mcommit 71c39a6cc30da17a34b0bf82c05a672cb6b589be[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 15 11:47:10 2021 -0600
+
+    added proyecto catalogo
+
+[33mcommit 8660ec00f19a6ac5912a34ed46980ba13e86b3bd[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 15 10:47:44 2021 -0600
+
+    added partidas catalogo
+
+[33mcommit 0bb6ad479bf9f86239536051f76de1406b044e11[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 15 08:57:29 2021 -0600
+
+    fixing
+
+[33mcommit 1cd4b73c838fa64228022132b997926c225b4431[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 15 08:55:59 2021 -0600
+
+    added multiples tramites a una cita
+
+[33mcommit e898eaad682068d173feb45ed0d3da973389863a[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 14 15:15:33 2021 -0600
+
+    servicios added completed
+
+[33mcommit 5306dec97cf11bfc38a24bfdc1f97bc666dc31c2[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 14 15:04:19 2021 -0600
+
+    tipo urgencia completed
+
+[33mcommit ecf63b29b7365b14334960e3c29ee21d4fa07253[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 14 14:54:53 2021 -0600
+
+    tipo cita completed
+
+[33mcommit 779936540de5acdad050dfe83f65faf6f1d8befd[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 14 13:57:56 2021 -0600
+
+    fixing index citas
+
+[33mcommit 1c01a5bc6790fce9e43a99c75a19c55403d7f2bc[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 14 13:51:47 2021 -0600
+
+    added numero de referencia
+
+[33mcommit db152b40d44ebea23e9c3b220765db9cf651b4b8[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 14 12:09:50 2021 -0600
+
+    working on citas
+
+[33mcommit 2950bdfd6608b00731c6f4c9ad3d01912e512aa7[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 14 11:00:50 2021 -0600
+
+    reestructurando
+
+[33mcommit dd582262441e24483b1e36f5a7bc6c8a2d05e901[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Thu Jun 10 13:19:48 2021 -0600
+
+    adding seeders
+
+[33mcommit bb0293ce4420e1ea983afd07437f2c453e3d1524[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 9 15:53:39 2021 -0600
+
+    empezando cita catalogo
+
+[33mcommit cc5abaa412afe72478b20808f807b958138bbb88[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 9 10:25:12 2021 -0600
+
+    add opc for adding and removing files to documentos
+
+[33mcommit ed36db5ea958134e3b019712b096ac0a67e6a77e[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 9 09:09:23 2021 -0600
+
+    added documentos catalogo
+
+[33mcommit 8abd20b10c8652971bb835a873c45ef73e3cad34[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Wed Jun 9 08:44:31 2021 -0600
+
+    ADD tramites y estados catalogos
+
+[33mcommit c23220e28d8ff4213f3a90eecb2056a2f41620ee[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Tue Jun 8 14:01:08 2021 -0600
+
+    migraciones added
+
+[33mcommit 12730570ee92c1710c15b1754d462bb4dca58de7[m
+Merge: d589fa7 17a8f00
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 7 15:24:18 2021 -0600
+
+    merge ft marlon and base limpia
+
+[33mcommit d589fa7a474e248f5de6f669fdaed790a79ec8e5[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmarlon[m[33m, [m[1;32mluis[m[33m, [m[1;32merick[m[33m, [m[1;32mcarlos[m[33m)[m
+Author: luisramirez1997 <luisramirez1997>
+Date:   Mon Jun 7 15:23:00 2021 -0600
+
+    ADD BASE LIMPIA
+
+[33mcommit 17a8f00b5101e7258115303d2a865a362a47cfed[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 7 13:05:26 2021 -0600
+
+    ADD migrations
+
+[33mcommit 9dfd03943b7a4ae2e9f81c8fdff0e08cf2f40924[m[33m ([m[1;32mprueba[m[33m)[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 7 15:34:51 2021 +0000
+
+    Update README.md
+
+[33mcommit c86f1263887067e26d89c3feff5bbac0ca74eac9[m
+Author: San Salvador <desarrollo.sistemas.amss@gmail.com>
+Date:   Mon Jun 7 09:26:52 2021 -0600
+
+    Initial commit

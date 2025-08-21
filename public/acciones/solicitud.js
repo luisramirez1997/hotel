@@ -1,0 +1,133 @@
+$('body').on('click', '#items a', function(){
+    var id      = $(this).data("id");
+    var tipo    = $(this).attr('id');
+    // editar
+    if(tipo == 2){ // resuelta
+        resuelta(id);
+    }else if(tipo == 3){ // noresuelta
+        noresuelta(id);
+    }
+})
+
+function eliminar(id) {
+    Swal.fire({
+        title: 'Quiere eliminar este registro?',
+        type: 'warning',
+        showCancelButton: true,
+        confirmButtonColor: '#3085d6',
+        cancelButtonColor: '#d33',
+        confirmButtonText: 'Si, Eliminar!',
+        confirmButtonClass: 'btn btn-warning',
+        cancelButtonText: 'Cancelar',
+        cancelButtonClass: 'btn btn-danger ml-1',
+        buttonsStyling: false,
+        allowOutsideClick: function () {
+            !Swal.isLoading()
+        },
+    }).then(function (result) {
+        if (result.value) {
+            $.ajax({
+                type: 'GET',
+                url: '/tramites/delete/'+id,
+                data: $(this).serialize(),
+                success: function(data) {
+                    if (data.type == 'success'){
+                        
+                        autClose(data.title);
+                        setTimeout(function(){ location.reload(); }, 1500);
+                        
+                    }else if(data.type == 'error'){ 
+                        msg_type(data.type,data.title,'');
+                    }
+                }   
+            });
+            
+        }
+        else if (result.dismiss === Swal.DismissReason.cancel) {
+            msg_type('success','Tu registro imaginario ha sido salvado','');
+        }
+    })
+}
+
+
+function resuelta(id){
+
+    Swal.fire({
+        title: 'Solicitud Resuelta?',
+        type: 'warning',
+        showCancelButton: true,
+        confirmButtonColor: '#3085d6',
+        cancelButtonColor: '#d33',
+        confirmButtonText: 'Si',
+        confirmButtonClass: 'btn btn-warning',
+        cancelButtonText: 'Cancelar',
+        cancelButtonClass: 'btn btn-info ml-1',
+        buttonsStyling: false,
+        allowOutsideClick: function () {
+            !Swal.isLoading()
+        },
+    }).then(function (result) {
+        if (result.value) {
+            $.ajax({
+                type: 'GET',
+                url: '/solicitudes/resuelta/'+id,
+                data: $(this).serialize(),
+                success: function(data) {
+                    if (data.type == 'success'){
+                        
+                        autClose(data.title);
+                        setTimeout(function(){ location.reload(); }, 1500);
+                        
+                    }else if(data.type == 'error'){ 
+                        msg_type(data.type,data.title,'');
+                    }
+                }   
+            });
+            
+        }
+        else if (result.dismiss === Swal.DismissReason.cancel) {
+            msg_type('success','Tu registro imaginario ha sido salvado','');
+        }
+    })
+}
+
+function noresuelta(id){
+
+    Swal.fire({
+        title: 'Solicitud  No Resuelta?',
+        type: 'warning',
+        showCancelButton: true,
+        confirmButtonColor: '#3085d6',
+        cancelButtonColor: '#d33',
+        confirmButtonText: 'Si',
+        confirmButtonClass: 'btn btn-warning',
+        cancelButtonText: 'Cancelar',
+        cancelButtonClass: 'btn btn-info ml-1',
+        buttonsStyling: false,
+        allowOutsideClick: function () {
+            !Swal.isLoading()
+        },
+    }).then(function (result) {
+        if (result.value) {
+            $.ajax({
+                type: 'GET',
+                url: '/solicitudes/noresuelta/'+id,
+                data: $(this).serialize(),
+                success: function(data) {
+                    if (data.type == 'success'){
+                        
+                        autClose(data.title);
+                        setTimeout(function(){ location.reload(); }, 1500);
+                        
+                    }else if(data.type == 'error'){ 
+                        msg_type(data.type,data.title,'');
+                    }
+                }   
+            });
+            
+        }
+        else if (result.dismiss === Swal.DismissReason.cancel) {
+            msg_type('success','Tu registro imaginario ha sido salvado','');
+        }
+    })
+}
